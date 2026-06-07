@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #02040D;
+  --card-bg: #050814;
+  --container-bg: #070b0e;
+  --border-color: rgba(98, 98, 98, 0.185);
+  --shadow-color: rgba(30, 53, 255, 0.24);
+  --accent-color: #667eea;
+  --accent-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --text-color: #ffffff;
+  --text-muted: #8899a6;
+  --glow-color: rgba(102, 126, 234, 0.4);
+}
+
+body {
+  background-color: var(--app-bg);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@font-face {
+  font-family: Lexend;
+  src: url("./assets/fonts/Lexend/Lexend-VariableFont_wght.ttf") format("woff2");
+}
+
+@theme {
+  --font-Lexend: Lexend
+  --breakpoint-3xl : 120rem
+}
+
+.BarKiri {
+  background-color: var(--card-bg);
+  border: 2px solid var(--border-color);
+  box-shadow:
+    0 0 20px var(--shadow-color),
+    inset 0 0 20px rgba(255,255,255,0.03);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.BarCuaca {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow:
+    0 0 10px var(--shadow-color),
+    inset 0 0 20px rgba(255,255,255,0.03);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.BarTrend {
+  background-color: var(--card-bg);
+  border: 2px solid var(--border-color);
+  box-shadow:
+    0 0 10px var(--shadow-color),
+    inset 0 0 20px rgba(255,255,255,0.03);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search {
+  background-color: var(--container-bg);
+  border-radius: 0px 0px 0px 0px;
+  outline: none;
+  border: 2px solid var(--border-color);
+  border-left: transparent;
+  border-right: transparent;
+  color: var(--text-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.enter {
+  border-radius: 0px 25px 25px 0px;
+  background-color: #72727285;
+  color: rgb(255, 255, 255);
+  border: 2px solid var(--border-color);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.seacrh:placeholder-shown {
+  margin-left: 20px;
+  display: grid;
+}
+
+.searchArea {
+  border-radius: 16px;
+  background: var(--card-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  visibility: hidden;
+  margin-top: 2px;
+  min-width: 384px;
+  border: 1px solid var(--border-color);
+  box-shadow:
+    0 8px 32px rgba(0,0,0,0.4),
+    0 0 15px var(--shadow-color);
+  animation: searchSlideIn 0.2s ease-out;
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+@keyframes searchSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom scrollbar for Container */
+.Container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.Container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.Container::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+.Container::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+/* Post card animation */
+.postCard {
+  animation: postFadeIn 0.3s ease-out;
+}
+
+@keyframes postFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.plus {
+  background-color: var(--container-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.plus:hover {
+  background-image: var(--accent-gradient);
+  cursor: pointer;
+}
+
+.iconKaca {
+  background-color: var(--container-bg);
+  border-radius: 25px 0px 0px 25px;
+  border: 2px solid var(--border-color);
+  border-right: transparent;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.Container {
+  background-color: var(--container-bg);
+  border-color: var(--border-color);
+  box-shadow:
+    0 0 10px var(--shadow-color),
+    inset 0 0 20px rgba(255,255,255,0.03);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
